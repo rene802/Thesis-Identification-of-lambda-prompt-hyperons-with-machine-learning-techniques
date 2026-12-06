@@ -1,1 +1,35 @@
-
+The identification of Λ hyperons in high-energy particle collisions is essential
+for studying the production and properties of strongly interacting matter. In
+this thesis, machine learning techniques are investigated for the identification
+of Λ hyperons in proton-proton collisions recorded by the ALICE experiment
+at the CERN LHC, and at √s= 13.6 TeV. The analysis focuses on the sepa-
+ration of reconstructed candidates into prompt, non-prompt and background
+candidates. The prompt Λ hyperons are produced at the primary collision
+vertex, while non-prompt Λ hyperons mainly originate from the secondary
+vertex.
+A multiclass boosted decision tree based on the XGBoost algorithm is
+trained using the sub-samples of Monte Carlo simulated data for the prompt
+and non-prompt, and a sub-sample of experimental data for the background.
+These sub-samples have been prepared and selected according to specific
+topological variables related to the reconstructed Λ decay for prompt and
+non-prompt samples, and the invariant mass sideband for the background
+sample. The classifier is optimized to distinguish the three candidates and
+is subsequently applied to an independent experimental data sample. The
+composition of the experimental sample is determined using template fits
+of the BDT score, with Monte Carlo templates describing the prompt, non-
+prompt, and background contributions. To improve the agreement between
+simulation and experimental data, a smearing procedure is applied to the
+reconstructed variable DCAv0
+,PV distribution, one of the most important
+variables used by the classifier. The corrected templates show a substantially
+improved agreement with the experimental data.
+A BDT requirement of SBDT > 0.6 is then used to select a sample
+predominantly composed of prompt Λ candidates. The corresponding signal
+is extracted from invariant-mass fits and studied as a function of transverse
+momentum Pt and proper decay length ct. The extracted raw yields are
+corrected for the reconstruction efficiency and normalized to the number
+of analyzed events. Finally, the corrected ct distribution is fitted with an
+exponential function to determine the mean proper decay length of the Λ.
+The obtained value is cτ = 7.68 ±0.029 cm, corresponding to a lifetime of
+τ = (2.562±0.010)×10−10 s. This result is compatible in magnitude with the
+known Λ lifetime and provides a validation of the developed analysis strategy.
