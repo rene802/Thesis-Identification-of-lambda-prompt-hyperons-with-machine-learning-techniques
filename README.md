@@ -1,15 +1,18 @@
 # IDENTIFICATION OF LAMBDA PROMPT HYPERONS WITH MACHINE LEARNING TECHNIQUES
 
 ► Overview
+
 This project presents a Machine Learning approach for the identification and classification of Lambda (Λ) hyperons in proton-proton collisions using data from the ALICE experiment at CERN. The study focuses on the development of a Boosted Decision Tree (BDT) classifier based on the XGBoost algorithm to distinguish three categories of reconstructed Lambda candidates:
 * Prompt: Lambda hyperons produced directly in the primary collision or through strong and electromagnetic decays.
 * Non-Prompt: Lambda hyperons originating from weak decays of heavier strange particles, such as Xi and Omega baryons.
 * Background: Reconstructed candidates that are not matched to a true Monte Carlo Lambda particle.
 
 ► Scientific Context
+
 The analysis uses proton-proton collision data at a centre-of-mass energy of √s = 13.6 TeV, collected by the ALICE experiment at the Large Hadron Collider (LHC). The main objective is to improve the identification of Lambda hyperons using multivariate Machine Learning techniques.
 
 ► Methodology
+
 The analysis consists of several stages:
 1. Data preparation and candidate selection.
 2. Exploratory analysis of input variables.
@@ -22,12 +25,14 @@ The analysis consists of several stages:
 9. Signal extraction and lifetime analysis.
 
 ► Machine Learning Model
+
 The classification task is performed using an XGBoost Boosted Decision Tree, the model is trained to distinguish three classes:
 * Background
 * Prompt
 * Non-Prompt
 
 ► The input features include:
+
 * DcaPosPV    (Distance of closest approach positive from the primary vertex)
 * DcaNegPV    (Distance of closest approach negative from the primary vertex)
 * DcaV0Tracks (Distance of closest approach from the decay point V0 and the two tracks)
@@ -36,12 +41,14 @@ The classification task is performed using an XGBoost Boosted Decision Tree, the
 * NB : These input features are useful to describe the decay topology of the prompt and non-prompt lambda hyperons. Their structure images are included in the results/directory.
 
 ► Hyperparameter optimization is performed using Optuna, model performance is evaluated using:
+
 * ROC curves
 * Area Under the Curve (AUC)
 * Confusion matrix
 * SHAP feature importance
 
 ► Results
+
 The model achieves promising classification performance, with a multi-class ROC-AUC score obtained during the optimization and evaluation process, the analysis also investigates the application of the classifier to experimental data and its impact on signal extraction and lifetime measurements. Selected figures and numerical results are available in the results/directory.
 
 ► Software and Libraries
