@@ -44,8 +44,7 @@ The classification task is performed using an XGBoost Boosted Decision Tree, the
 ► Results
 The model achieves promising classification performance, with a multi-class ROC-AUC score obtained during the optimization and evaluation process, the analysis also investigates the application of the classifier to experimental data and its impact on signal extraction and lifetime measurements. Selected figures and numerical results are available in the results/directory.
 
-► Software and Libraries
-The project uses the following tools and libraries:
+► Software and Libraries. The project uses the following tools and libraries:
 * Python
 * ROOT
 * XGBoost
