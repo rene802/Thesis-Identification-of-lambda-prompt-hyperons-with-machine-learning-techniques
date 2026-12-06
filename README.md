@@ -44,7 +44,9 @@ The classification task is performed using an XGBoost Boosted Decision Tree, the
 ► Results
 The model achieves promising classification performance, with a multi-class ROC-AUC score obtained during the optimization and evaluation process, the analysis also investigates the application of the classifier to experimental data and its impact on signal extraction and lifetime measurements. Selected figures and numerical results are available in the results/directory.
 
-► Software and Libraries. The project uses the following tools and libraries:
+► Software and Libraries
+
+The project uses the following tools and libraries:
 * Python
 * ROOT
 * XGBoost
@@ -57,14 +59,17 @@ The model achieves promising classification performance, with a multi-class ROC-
 * Scikit-learn
 
 ► Data Availability
+
 The experimental and Monte Carlo datasets used in this analysis are not included in this repository.
 Access to the data is subject to the relevant ALICE collaboration policies and permissions.
 
 ► Author
+
 Master’s thesis project in Physics of Complex Systems.
 University of Turin
 Department of Physics
 Academic Year 2025–2026
 
 ► Acknowledgements
+
 This work was carried out in the context of the ALICE experiment at CERN.
