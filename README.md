@@ -33,7 +33,7 @@ The classification task is performed using an XGBoost Boosted Decision Tree, the
 * DcaV0Tracks (Distance of closest approach from the decay point V0 and the two tracks)
 * CosPA       (Cosine of pointing angle : angle between the transverse momentum and de decay line of lambda)
 * DcaV0PV     (Distance of closest approach from the decay point and the primary vertex)
-NB : These input features are useful to describe the decay topology of the prompt and non-prompt lambda hyperons. Their structure images are included in the results/directory.
+* NB : These input features are useful to describe the decay topology of the prompt and non-prompt lambda hyperons. Their structure images are included in the results/directory.
 
 ► Hyperparameter optimization is performed using Optuna, model performance is evaluated using:
 * ROC curves
