@@ -1,4 +1,4 @@
-# IDENTIFICATION OF LAMBDA HYPERONS WITH MACHINE LEARNING TECHNIQUES
+# IDENTIFICATION OF LAMBDA PROMPT HYPERONS WITH MACHINE LEARNING TECHNIQUES
 
 ► Overview
 This project presents a Machine Learning approach for the identification and classification of Lambda (Λ) hyperons in proton-proton collisions using data from the ALICE experiment at CERN. The study focuses on the development of a Boosted Decision Tree (BDT) classifier based on the XGBoost algorithm to distinguish three categories of reconstructed Lambda candidates:
